@@ -1,13 +1,20 @@
 /* You can add global styles to this file, and also import other style files */
 *{
     direction: rtl;
+    -webkit-tap-highlight-color: transparent;
 }
 body{
     /* overflow: hidden; */
-
+width: 100%;
+/* height: 100vw; */
 }
 html{
     /* overflow: hidden; */
-width: 100vw;
-    width: fit-content;
+/* width: 100vw; */
+    /* width: fit-content; */
+}
+button:active{
+    opacity:.8;
+    /* background-color: aliceblue !important; */
+    /* color: black !important; */
 }
