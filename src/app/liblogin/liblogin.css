@@ -1,0 +1,324 @@
+* {
+  color: #000f2b;
+}
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+input:focus {
+  box-shadow: 0.1em 0.1em 0.1em 0.2em rgba(0, 0, 0, 0.3) !important;
+  box-shadow: 0em 0em 0.01em 0.1em rgba(0, 0, 0, 0.2) !important;
+
+  border: none;
+  outline: none;
+}
+@media (max-width: 1000px) {
+  .contain {
+    flex-direction: column;
+    padding: 0 !important;
+    > .first {
+      width: 90% !important;
+    }
+  }
+}
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  max-width: 90rem;
+  min-width: 99%;
+  min-height: 100vh;
+  height: fit-content;
+  align-items: center;
+  margin: auto;
+  background-color: #fbf9f5;
+  justify-content: space-between !important;
+  /* padding: 1em; */
+  > .contain {
+    display: flex;
+    gap: 1em;
+    /* flex-direction: column; */
+    /* justify-content: space-between; */
+    align-items: center;
+    width: 100%;
+    max-width: 90rem;
+    min-width: 99%;
+    width: 100%;
+    display: flex;
+    /* flex-direction: column; */
+    max-width: 90rem;
+    padding: 1em 1em 1em 1.1em;
+    min-width: 99%;
+    height: fit-content;
+    align-items: center;
+    margin: auto;
+    background-color: #fbf9f5;
+    justify-content: space-between !important;
+    /* padding: 1em; */
+    height: fit-content;
+    align-items: center;
+    margin: auto;
+    > .first {
+      /* margin-top: 3em; */
+      height: fit-content;
+      min-height: 10em;
+      /* max-height: 12rem; */
+      display: flex;
+      width: 40%;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      /* margin-bottom: 1vw; */
+      > .img {
+        border-radius: 50%;
+        width: 9em;
+        height: 9em;
+        min-height: 5em;
+        max-width: 10em;
+        max-height: 14em;
+        background: url('./Orsozox.jpe') no-repeat;
+        background-position: center 30%;
+        background-size: cover;
+      }
+      > .content {
+        height: fit-content;
+        max-height: 12rem;
+        display: flex;
+        gap: 0.5em;
+        width: 91%;
+        padding: 0.4em;
+        > h2 {
+          font-size: 1.79rem;
+          text-wrap: wrap;
+          text-align: center;
+          margin: 0;
+          font-weight: 800;
+          width: 100%;
+        }
+        > p {
+          width: 100%;
+          text-align: center;
+          font-weight: 400;
+          font-size: 0.79em;
+          color: black;
+          margin: 0;
+        }
+      }
+    }
+    > .form {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 80%;
+      max-width: 22.5em;
+      height: auto;
+      margin: auto;
+      padding: 1em 1.3em 1em 1em;
+      min-height: 40%;
+      gap: 0.8em;
+      border-radius: 1em;
+      flex-direction: column;
+      background-color: #fff;
+      box-shadow: 0 0em 0.2em 0.001em rgba(0, 0, 0, 0.2) !important;
+      > .first:nth-child(1):after {
+        content: '';
+        width: 80%;
+        height: 0.01em;
+        position: absolute;
+        bottom: 1em;
+        background-color: #000f2b;
+      }
+      > .first {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* height: 18%; */
+        width: 99%;
+        position: relative;
+        > .btns1 {
+          width: 100% !important;
+          position: relative;
+          transition: all 0.2s ease;
+          background-color: transparent !important;
+          > .btn::after {
+            content: '';
+            width: 60%;
+            position: absolute;
+            bottom: -0.3em;
+            transition: all 0.3s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+            outline: 0;
+            left: 18%;
+            background-color: #000f2b;
+          }
+          > .btn {
+            transition: all 0.2s ease;
+            position: relative;
+            background-color: transparent !important;
+            transition: all 0.3s cubic-bezier(0.6, -0.28, 0.735, 0.045) !important;
+            outline: 0;
+          }
+          > .btn.select::after {
+            height: 0.2em;
+
+            transition: all 0.2s ease;
+
+            /* left: 10%; */
+            /* height: .01em; */
+          }
+          > .btn.select {
+            color: #000f2b !important;
+            background-color: transparent !important;
+          }
+        }
+        > .btns {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 0.1em;
+          width: 88%;
+          height: auto;
+          margin-bottom: 1em;
+          text-align: center;
+          border-radius: 0.6em;
+          /* max-height: 2em; */
+          background-color: #efeeee;
+          /* max-width: 80% !important; */
+          padding: 0.2em;
+          transition: all 0.3s ease-out;
+          /* max-height: 10em; */
+          > .btn {
+            /* height: 18%; */
+            width: 50%;
+            padding: 0.8em;
+            box-sizing: border-box;
+            /* max-height: 1em; */
+            text-align: center;
+            max-height: 10em !important;
+            text-wrap: nowrap;
+            background-color: #efeeee;
+            border-radius: 1em;
+            color: #000f2b;
+            font-weight: 800;
+            font-size: 66%;
+            transition: all 0.3s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+            outline: 0;
+            border: 0;
+            text-wrap: wrap;
+          }
+          > .btn.selected {
+            color: #0f2547;
+            background-color: #fff;
+          }
+        }
+      }
+      .passwords {
+        gap: 0.4em;
+        width: 95%;
+        align-self: flex-start;
+        justify-content: start;
+        align-items: start;
+        display: flex;
+        justify-content: space-between;
+        > .form-input {
+          width: 47%;
+        }
+      }
+
+      > button {
+        /* background-color: #000f2b; */
+        color: #fff;
+        width: 100%;
+        border-radius: 1em;
+        font-size: 0.6em;
+        /* width: 55%; */
+        /* padding: 1.2em 3em; */
+        margin-top: 2.7em;
+        text-wrap: nowrap;
+        /* background-color: #efeeee; */
+        border-radius: 1.1em;
+        color: #fff;
+        outline: 0;
+        border: 0;
+        background-color: #0f2547;
+        font-weight: 800;
+        border: none;
+        outline: none;
+        /* box-shadow: 0 .02em 3em .001em rgba(0,0,0,.2) !important; */
+        box-shadow: 0 0em 1em 0.001em rgba(0, 0, 0, 0.2) !important;
+        font-size: 70%;
+        width: 100%;
+        /* border: .0px solid #000f2b; */
+        /* box-shadow:0em .001em .09em rgba(0,0,0,.7) ; */
+        /* border-radius: .6em; */
+        transition: all 0.3s ease;
+        /* padding: .87em 1em .87em 2.2em; */
+        padding: 1.1em 1.2em 1.1em 1em;
+        /* max-height: 1.4em !important; */
+      }
+    }
+  }
+  > .footer {
+    display: flex;
+    justify-content: center;
+    gap: 0.3em;
+    align-items: center;
+    width: fit-content;
+    padding: 0.6em 1.2em;
+    height: fit-content;
+    background-color: #fdeadc;
+    border-radius: 0.7em;
+    margin-top: 3em;
+    > p {
+      /* text-wrap: nowrap; */
+      margin: 0;
+      color: #351c01;
+      font-weight: 500;
+      font-size: 0.57em;
+    }
+    > h5 {
+      /* text-wrap: nowrap; */
+      margin: 0;
+      padding: 0;
+      font-size: 0.6em;
+      color: #2b0c0a;
+      font-weight: 700;
+    }
+  }
+}
+.btn {
+  cursor: pointer;
+}
+button:hover {
+  transform: scale(0.99);
+}
+.btn:hover {
+  transform: scale(1.01);
+  background-color: #00102b;
+  outline: 0;
+}
+.form-input {
+  gap: 0.4em;
+  width: 100%;
+  justify-content: start;
+  align-items: start;
+  /* height: 18%; */
+  /* width: 55%; */
+  > label {
+    font-size: 0.66em;
+    font-weight: 800;
+  }
+  > input {
+    background-color: #fff;
+    font-size: 70%;
+    width: 92%;
+    border: 0px solid #000f2b;
+    box-shadow: 0em 0.001em 0.09em rgba(0, 0, 0, 0.7);
+    border-radius: 0.6em;
+    transition: all 0.3s ease;
+    /* padding: .87em 1em .87em 2.2em; */
+    padding: 1.1em 1.2em 1.1em 1em;
+    max-height: 1.4em !important;
+  }
+}

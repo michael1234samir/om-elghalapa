@@ -1,0 +1,197 @@
+*{
+    color: #010006;
+
+                transition: all .3s ease;
+
+}
+.body{
+    width: fit-content !important;
+display: flex;
+    .sidebar{
+        margin-top: 2em;
+        display: flex;
+        gap: 1em;
+        /* width: 13% !important; */
+        padding-inline: .3em;
+        flex-direction: column;
+        width: fit-content;
+        >.user{
+            width: 80%;
+            display: flex;
+            align-items: center;
+            padding: .01em 1em;
+ border-radius: 1em;
+ gap: .5em;
+            background-color: #f3f4f6;
+            justify-content: center;
+            height: fit-content;
+            >.logo{
+                width: 24%;
+                height: 3em;
+                margin-top: 1em;
+                align-self: self-start;
+                /* border-radius: 50%; */
+                background: url('./user\ \(2\).png') no-repeat;
+background-size: contain;
+            }
+            >.content{
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-items: start;
+                height: fit-content;
+                gap: .1em;
+                margin-bottom: 0;
+                >h4{
+                    font-size: .79em;
+                    margin: 0;
+                }
+                >p{
+                    margin: 0;
+                    font-size: .6em;
+                }
+            }
+        }
+        >.items{
+            /* gap: 1em; */
+            display: flex;
+            flex-direction: column;
+            gap: .1em;
+            width: 90%;
+            justify-content: space-between;
+            align-items: start;
+                transition: all .3s ease;
+            >.item{
+                display: flex;
+                justify-content: flex-start;
+                align-items: start;
+                width: 90%;
+                cursor: pointer;
+                transition: all .3s ease;
+                font-size: .72em;
+                font-weight: 500;
+                border-radius: .3em;
+                padding: .69em 1.7em .69em .3em;
+            }
+        }
+    }
+    .lastitem{
+position: absolute;
+bottom: 0;
+    }
+}
+.main{
+    overflow: hidden;
+    width: 90vw;
+}
+.item:hover{
+    border-right: .3em solid #8e4901;
+    background-color: #f7f8fa;
+}.footer{
+  display: none;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  height: 5em;
+margin-top: 1em;
+margin-bottom: 1em;
+  position: sticky;
+  bottom: 0em;
+  z-index: 100000;
+  max-width: 90em;
+  >.btns{
+    padding: .2em .8em;
+    border-radius: 2em !important;
+    background-color: #fff !important;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+>.btn{
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 1.4em;
+  width: 9%;
+  /* min-width: 8%; */
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: .9em 1.2em;
+  border-radius: 1em;
+  transition: all .2s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+  >.imgframe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 10/9;
+  width: 100%;
+  >.img{
+  width: 70%;
+  height: 80%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* color: #; */
+    /* background-image: url('../../assets/_2.png'); */
+
+}
+}
+}
+>.btn:nth-child(1){
+
+  .img{
+      
+      background-image: url('../../assets/footer/_2.png');
+    }
+    
+}
+
+>.btn:nth-child(2){
+    
+    .img{
+      background-image: url('../../assets/footer/_1.png');
+    /* background-image: url('../../assets/_4.png'); */
+    
+  }
+  
+}
+>.btn:nth-child(4){
+
+  .img{
+    /* background-image: url('../../assets/_5.png'); */
+    background-image: url('../../assets/footer/_4.png');
+ 
+}
+  
+}
+>.btn:nth-child(3){
+  .img{
+    /* background-image: url('../../assets/_6.png'); */
+    background-image: url('../../assets/footer/_3.png');
+    
+  }
+}
+>.btn:nth-child(5){
+  .img{
+    /* background-image: url('../../assets/_6.png'); */
+    background-image: url('../../assets/footer/_5.png');
+    
+  }
+}
+}
+}
+.btn:hover{
+  transform: scale(1.04);
+  background-color: #d7e2ff;
+}
+@media (max-width:1000px){
+    .body{
+        flex-direction: column !important;
+    }
+    .footer{
+        display: flex;
+    }
+    .sidebar{
+        display: none !important;
+    }
+}

@@ -1,0 +1,69 @@
+<div class="container">
+<div class="contain">
+    <div class="first">
+      <div class="img"></div>
+      <div class="content">
+        <h2>
+          
+        خدمة إخوة الرب — ملوي
+        </h2>
+        <p>
+        كنيسة ماريوحنا المعمدان وايليا النبى واخنوخ البار بملوي • بوابة الإدارة والخدام
+        </p>
+      </div>
+    </div>
+    <div class="form">
+      <div class="first">
+        <div class="btns btns1">
+          <div (click)="select1(0)" [class.select]="selected1()==true" class="btn btn1">تسجيل الدخول</div>
+          <div (click)="select1(1)" [class.select]="selected2()==true" class="btn btn2">- إنشاء حساب جديد</div>
+          </div>
+          </div>
+                <div class="first">
+                  <div class="btns">
+                    <div (click)="selectuser(0)" [class.selected]="selectuser1()==true" class="btn btn1">أبونا (مدير النظام)</div>
+                    <div (click)="selectuser(1)" [class.selected]="selectuser2()==true" class="btn btn2">خادم</div>
+                  </div>
+                </div>
+          @if (login() == true) {
+      <div class="form-input content">
+        <label for="mail"> رقم الهاتف أو البريد الإلكتروني </label><input type="tel" placeholder="مثال: 00000000000" />
+      </div>
+      <div class="form-input content">
+        <label for="mail"> كلمة المرور </label><input type="password" id="password" placeholder="......." />
+      </div>
+      <button type="submit">تسجيل الدخول</button>
+      }
+      @if (login()==false) {
+      <div class="form-input content">
+        <label for="username"> الاسم الكامل </label><input type="text" placeholder="مثال: مينا سمير" />
+      </div>
+      <div class="form-input content">
+        <label for="mail">
+          رقم الهاتف / الواتساب *
+        </label><input type="tel" placeholder="مثال: 012XXXXXXXX" />
+      </div>
+      
+        <div class="form-input content">
+        <label for="church"> اسم الكنيسة أو الإيبارشية (اختياري)</label><input type="text"
+          placeholder="مثال: كنيسة السيدة العذراء بأسيوط" />
+        </div>
+        <div class="passwords">
+
+          <div class="form-input content">
+            <label for="password"> كلمة المرور </label>
+            <input type="password" id="password" placeholder="......." />
+          </div>
+          <div class="form-input content">
+            <label for="password"> تأكيد كلمة المرور * </label>
+            <input type="password" id="password2" placeholder="تأكيد كلمة المرور" />
+          </div>
+        </div>
+      <button type="submit">
+      
+        إنشاء الحساب</button>
+      }
+      </div>
+</div>
+  
+</div>
