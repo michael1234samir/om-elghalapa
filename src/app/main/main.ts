@@ -11,7 +11,7 @@ import {
 @Component({
   imports: [],
   selector: 'app-main',
-  styleUrl: './main.css',
+  styleUrls: ['./main.css', 'main2.css'],
   templateUrl: './main.html',
 })
 export class Main implements OnInit {
