@@ -196,15 +196,15 @@
 </div>  
 </div>
 <div class="items">
-  <div class="item">
+  <div class="item" (click)="route(0)">
      لوحة التحكم الرئيسية
      </div>
-   <div class="item">
+  <div class="item" (click)="route(1)">
 
      عرض الأسر المسجلة
    </div>
    
-   <div class="item">
+  <div class="item" (click)="route(2)">
 
      إضافة أسرة جديدة
    </div>
@@ -229,7 +229,11 @@
     </div> 
   </div>
 </div>
-<app-liblogin />
+<div class="main">
+
+  <router-outlet />
+</div>
+</div>
 <!-- <div class="main">
 </div> -->
 <!-- <router-outlet /> -->
@@ -246,29 +250,28 @@
       <div class="imgframe">
         <div class="img"></div>
       </div>
-      الأقسام
+  أسرة
     </div>
     <div class="btn" (click)="route(2)">
       <div class="imgframe">
         <div class="img"></div>
       </div>
-      السلة
+    اضافة أسرة
     </div>
     <div class="btn" (click)="route(3)">
       <div class="imgframe">
         <div class="img"></div>
       </div>
-      حسابي
+    الاحتياجات
     </div>
     <div class="btn" (click)="route(4)">
       <div class="imgframe">
         <div class="img"></div>
       </div>
-      حسابي
+    المزيد
     </div>
   </div>
 </footer>
-</div>
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * * -->

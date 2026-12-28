@@ -135,7 +135,7 @@ input:focus {
         justify-content: center;
         align-items: center;
         /* height: 18%; */
-        width: 99%;
+        width: 100%;
         position: relative;
         > .btns1 {
           width: 100% !important;
@@ -161,7 +161,7 @@ input:focus {
           }
           > .btn.select::after {
             height: 0.2em;
-
+            
             transition: all 0.2s ease;
 
             /* left: 10%; */
@@ -177,11 +177,12 @@ input:focus {
           justify-content: center;
           align-items: center;
           gap: 0.1em;
-          width: 88%;
+          width: 100%;
           height: auto;
           margin-bottom: 1em;
           text-align: center;
           border-radius: 0.6em;
+          /* gap: 3em; */
           /* max-height: 2em; */
           background-color: #efeeee;
           /* max-width: 80% !important; */
@@ -190,8 +191,8 @@ input:focus {
           /* max-height: 10em; */
           > .btn {
             /* height: 18%; */
-            width: 50%;
-            padding: 0.8em;
+            width: 70%;
+            padding: 1em;
             box-sizing: border-box;
             /* max-height: 1em; */
             text-align: center;
@@ -254,7 +255,7 @@ input:focus {
         /* border-radius: .6em; */
         transition: all 0.3s ease;
         /* padding: .87em 1em .87em 2.2em; */
-        padding: 1.1em 1.2em 1.1em 1em;
+        padding: 1.5em 1.2em 1.5em 1em;
         /* max-height: 1.4em !important; */
       }
     }
@@ -311,14 +312,14 @@ button:hover {
   }
   > input {
     background-color: #fff;
-    font-size: 70%;
+    font-size: 73%;
     width: 92%;
     border: 0px solid #000f2b;
     box-shadow: 0em 0.001em 0.09em rgba(0, 0, 0, 0.7);
     border-radius: 0.6em;
     transition: all 0.3s ease;
     /* padding: .87em 1em .87em 2.2em; */
-    padding: 1.1em 1.2em 1.1em 1em;
+    padding: 1.4em 1.2em 1.4em 1em;
     max-height: 1.4em !important;
   }
 }

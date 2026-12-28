@@ -2,18 +2,24 @@
 *{
     direction: rtl;
     -webkit-tap-highlight-color: transparent;
+color: #0F2547 ;
 }
+
 body{
     /* overflow: hidden; */
-width: 100%;
+/* width: 100vw; */
 /* height: 100vw; */
 }
 html{
+    background-color: #f7f9fb;
     /* overflow: hidden; */
 /* width: 100vw; */
-    /* width: fit-content; */
+/* max-width: 100vw; */
+/* overflow-x: hidden; */
+/* width: fit-content; */
 }
 button:active{
+    font-family: 'Cairo','Plus Jakarta Sans',sans-serif !important;
     opacity:.8;
     /* background-color: aliceblue !important; */
     /* color: black !important; */

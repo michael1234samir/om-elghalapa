@@ -1,1 +1,107 @@
-<p>main works!</p>
+<div class="container">
+    <div class="contain1">
+        <div class="content">
+            <h3>
+                كنيسه مار يوحنا وايليا النبى واخنوخ البار بملوى
+            </h3>
+            <h1>
+                اهلا بك,أبونا / ايلياس
+            </h1>
+            <p>
+                متابعة شاملة الاحوال المسجلة وتواريخ الاحتياجات فى المناطق الخمس بروح المحبة والشركة
+            </p>
+        </div>
+        <div class="btn">
+            اضافة أسرة جديده
+        </div>
+    </div>
+    <div class="contain2">
+        <div class="cards">
+            @for(card of cards();track $index){
+
+            <div class="card" #card>
+                <div class="first">
+                    <h3>
+                        {{card.firsth3}}
+                    </h3>
+                    <div class="image">
+
+                        <div class="img"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h1>
+                        {{card.bodyh1}}
+                    </h1>
+                    <span>
+                        {{card.bodyspan}}
+                    </span>
+                </div>
+                <p>
+                    {{card.p}}
+                </p>
+            </div>
+            }
+        </div>
+    </div>
+    <div class="contain3">
+        <div class="card1">
+            <div class="first">
+                <div class="content">
+                    <h2>
+                        توزيع الأسر في المناطق الخمس
+                    </h2>
+                    <p>
+                        نسبة وتعداد الأسر المسجلة في كل حي بمدينة ملوي
+                    </p>
+                </div>
+                <p>
+                    142 أسرة
+                </p>
+            </div>
+            <div class="dists">
+                @for(precen of precens();track $index){
+                <div class="dist">
+
+                    <div class="first">
+                        <p>
+                            {{precen.name}}
+                        </p>
+                        <h6>
+                            {{precen.familyNum}} أسرة
+                            ({{precen.precen}}%)
+                        </h6>
+                    </div>
+                    <div class="prec">
+                        <div class="prece"></div>
+                    </div>
+                </div>
+
+}
+</div>
+</div>
+<div class="card2">
+    <div class="first">
+        <div class="content">
+            <h2>
+                اختصارات سريعة
+            </h2>
+            <p>
+                الوصول المباشر لأقسام الخدمة الرئيسية
+            </p>
+        </div>
+    </div>
+    <div class="navs">
+        @for(nav of navs();track $index){
+        <div class="nav">
+            <div class="img"></div>
+            <h3>
+                {{nav}}
+            </h3>
+            <div class="img2"></div>
+        </div>
+        }
+    </div>
+</div>
+</div>
+</div>
