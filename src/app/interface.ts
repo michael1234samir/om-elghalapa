@@ -10,7 +10,11 @@ interface precen {
   familyNum: number;
   color: string;
 }
-
+interface nav {
+  name: string;
+  img: string;
+  color: string;
+}
 interface prece {
   numoffamily: number;
   precen: number;

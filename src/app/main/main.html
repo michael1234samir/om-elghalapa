@@ -92,11 +92,13 @@
         </div>
     </div>
     <div class="navs">
-        @for(nav of navs();track $index){
+        @for(nav of navs2();track $index){
         <div class="nav">
-            <div class="img"></div>
+            <div class="image" [style.background-color]="nav.color">
+                <div class="img" [style.background-image]="'url('+nav.img+')'"></div>
+            </div>
             <h3>
-                {{nav}}
+                {{nav.name}}
             </h3>
             <div class="img2"></div>
         </div>

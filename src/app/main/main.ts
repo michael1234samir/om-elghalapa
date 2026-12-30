@@ -50,6 +50,41 @@ export class Main implements OnInit {
     { familyNum: 25, precen: 17, name: 'حى غرب', color: ' #4b5e84' },
     { familyNum: 24, precen: 17, name: 'حى البلد', color: ' #904d00' },
   ]);
+  navs2 = signal<nav[]>([
+    {
+      img: '/navs/_5.png',
+      name: 'إضافة أسرة جديدة',
+      color: '#ffede1',
+    },
+    {
+      img: '/navs/_3.png',
+      name: 'عرض الأسر المسجلة',
+      color: '#ebf0ff',
+    },
+    {
+      img: '/navs/_6.png',
+      color: '#c5fde5',
+
+      name: 'المناطق الخمس',
+    },
+    {
+      img: '/navs/_1.png',
+      color: '#ffeacea',
+      name: 'الاحتياجات',
+    },
+    {
+      img: '/navs/_5.png',
+      color: '#eceef0',
+
+      name: 'التقارير والإحصائيات',
+    },
+    {
+      img: '/navs/_2.png',
+      color: '#ebf0ff',
+
+      name: 'إدارة الخدام',
+    },
+  ]);
   navs = signal<any>([
     'إضافة أسرة جديدة',
     'عرض الأسر المسجلة',

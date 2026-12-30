@@ -108,7 +108,7 @@ app-liblogin{
   z-index: 1000;
   box-shadow: 0 1em 1em 1em rgba(0,0,0,.1);
   /* border-radius: 3em; */
-  /* padding-inline: 2em; */
+  padding-inline:2em 0em 2em 2em;
   justify-content: center;
   align-items: center;
   height: fit-content !important;
@@ -206,7 +206,7 @@ margin-bottom: 1em;
   transform: scale(1.04);
   background-color: #d7e2ff;
 }
-@media (max-width:1000px){
+@media (max-width:1300px){
     .body{
 grid-template-columns:  1fr;
 
