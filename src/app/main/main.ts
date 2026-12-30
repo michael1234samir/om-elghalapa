@@ -44,11 +44,11 @@ export class Main implements OnInit {
     },
   ]);
   precens = signal<precen[]>([
-    { familyNum: 34, precen: 24, name: 'حى شمال' },
-    { familyNum: 28, precen: 20, name: 'حى جنوب' },
-    { familyNum: 31, precen: 22, name: 'حى شرق' },
-    { familyNum: 25, precen: 17, name: 'حى غرب' },
-    { familyNum: 24, precen: 17, name: 'حى البلد' },
+    { familyNum: 34, precen: 24, name: 'حى شمال', color: ' #0f2547' },
+    { familyNum: 28, precen: 20, name: 'حى جنوب', color: ' #fe932c' },
+    { familyNum: 31, precen: 22, name: 'حى شرق', color: ' #00a06f' },
+    { familyNum: 25, precen: 17, name: 'حى غرب', color: ' #4b5e84' },
+    { familyNum: 24, precen: 17, name: 'حى البلد', color: ' #904d00' },
   ]);
   navs = signal<any>([
     'إضافة أسرة جديدة',

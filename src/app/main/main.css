@@ -296,6 +296,12 @@ gap: .3em;
   border-radius: 1em;
   height: 1.5em;
   background-color: #edeef0;
+  >.prece{
+    width: 24%;
+    /* background-color: #0f2547; */
+    height: 100%;
+    border-radius: 2em;
+  }
 }
 
 }
