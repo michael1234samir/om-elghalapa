@@ -16,10 +16,10 @@ align-items: center;
         margin-top: .7em;
         display: flex;
         gap: 1em;
-
         gap: 1em;
         /* padding: 1em 0 0 3em; */
         align-self: self-start;
+        background-color: #fff;
         justify-self: start;
         /* width: 100% !important; */
         padding-inline: .5em .1em;
