@@ -3,12 +3,13 @@
     direction: rtl;
     -webkit-tap-highlight-color: transparent;
 color: #0F2547 ;
-}
+    font-family: 'Cairo','Plus Jakarta Sans',sans-serif !important;
 
+}
 body{
     /* overflow: hidden; */
-/* width: 100vw; */
-/* height: 100vw; */
+    /* width: 100vw; */
+    /* height: 100vw; */
 }
 html{
     background-color: #f7f9fb;
@@ -19,7 +20,6 @@ html{
 /* width: fit-content; */
 }
 button:active{
-    font-family: 'Cairo','Plus Jakarta Sans',sans-serif !important;
     opacity:.8;
     /* background-color: aliceblue !important; */
     /* color: black !important; */

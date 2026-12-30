@@ -10,10 +10,14 @@ gap: 0;
   flex-direction: column;
   justify-content: start;
   align-items: start;
+  background-color: #0f2547 !important;
   /* width: 100% !important; */
-  width: 98%;
+  width: 90%;
   /* border-radius: 2em !important; */
   /* margin: 0 !important; */
+  padding-top: 1em;
+  padding-inline: 1.5em 1em;
+  padding-block: 2em !important;
       /* padding:1em 1em 2em 1em; */
       box-shadow: 0 .3em .3em rgba(0,0,0,.2);
 background-color: #0f2547;
@@ -24,28 +28,28 @@ background-color: #0f2547;
         padding: 0 !important;
         /* gap: 0; */
         > h3 {
-          font-size: 0.83em;
+          font-size: 0.5em;
           font-weight: bolder;
           margin-bottom: 1.9em;
         }
         > h1 {
           text-wrap: nowrap;
-          font-size: 2em !important;
+          font-size: 1.4em !important;
           font-weight: bolder;
           margin: 0 0 0em 0;
         }
         > p {
           color: #d7e2ff;
-          font-size: .9em;
+          font-size: .7em;
           font-weight: 600;
           margin-bottom: 1em;
         }
       }
       > .btn {
-        width: 86%;
+        width: 84%;
         font-weight: 700 !important;
-        font-size:1em;
-        padding: 1.1em 1.7em;
+        font-size:.8em;
+        padding: 1.3em 1.7em;
       }
     }
     > .contain2 {
@@ -103,20 +107,23 @@ padding: 1em;
     width: 90%;
     /* padding: 0; */
     /* padding-right: 2.3em; */
-    gap: 3em !important;
+    gap: 1em !important;
     padding: 1em 1em 1em 2em;
     >.first{
       >.content{
         
         >h2{
-          font-size:1.2em;
+          /* line-height: 1.5em; */
+          font-size:.9em;
+          font-weight: 900;
         }
         >p{
+          display: none;
           font-size: .9em;
         }
       }
       >p{
-        font-size: 1.2em;
+        font-size: .9em;
         font-weight: 500;
       }
     }
@@ -125,15 +132,15 @@ padding: 1em;
         gap: .6em;
         >.first{
           >p{
-            font-size: .95em;
+            font-size: .75em;
           }
           >h6{
-            font-size: .90em;
+            font-size: .80em;
           }
         }
         >.prec{
 
-          /* height: 1em; */
+          height: 1em;
         }
       }
     }
@@ -167,14 +174,14 @@ padding: 1em;
         padding:1.1em 1em .7em .9em !important;
         align-items: start !important;
         >.image{
-          width: 2.2em;
+          width: 2em;
           padding: 1em .6em;
-          height: 2.3em;
+          height: 2em;
         }
         flex-direction: column;
 >h3{
   font-weight: 900;
-  font-size: .8em;
+  font-size: .7em;
   margin: 0;
 }
       }
